@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="preto">#FF000000</color>
+    <color name="branco">#FFFFFFFF</color>
+    <color name="azul">#FF1976D2</color>
+    <color name="azul_escuro">#FF0D47A1</color>
+</resources>

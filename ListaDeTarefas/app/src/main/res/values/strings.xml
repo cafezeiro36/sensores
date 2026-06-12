@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de Tarefas</string>
+    <string name="titulo_lista">Minhas Tarefas</string>
+    <string name="ler_tarefas">Ler em voz alta</string>
+</resources>
